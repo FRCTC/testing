@@ -1,2 +1,2 @@
-# template-base
-A template repository that has things that other repositories should have (rulesets, etc).
+# testing
+A general repository for testing and getting use to working within an organization, and following best practices.
